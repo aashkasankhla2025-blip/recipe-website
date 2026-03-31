@@ -1,0 +1,327 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:#f5f5f5;
+    line-height:1.5;
+    color:#44344f;
+}
+.navbar{
+    background-color:#222;
+    color:white;
+    padding:15px 20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+.navbar h2{
+    font-size:22px;
+}
+.navbar ul{
+    list-style:none;
+    display:flex;
+    gap:15px;}
+.navbar a{
+    color:white;
+    text-decoration:none;
+    padding:5px 8px;
+    border-radius:4px;
+    transition:0.3s;}
+.navbar a:hover{
+    background-color:#ff9800;
+    color:black;}
+.container{
+    width:90%;
+    margin:20px auto;
+    text-align: center;
+    font-size: 30px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;}
+.Para{
+    text-align: center;
+    padding:20px ;
+    font-size:15px;
+    color:rgb(255, 229, 198);
+    background-color: maroon;
+    border: 2px solid rgb(246, 121, 121);
+    border-radius: 15px;
+}
+.Head{
+    color:#312109;}
+#Head{
+    font-size: 40px;
+    color: rgb(107, 66, 15);
+    background-color: maroon;
+    border: 2px solid rgb(246, 121, 121);
+    border-radius: 15px;}
+.recipes{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    margin-top:20px;
+    justify-content:center;}
+.card{
+    background:rgb(63, 15, 15);
+    border-radius:8px;
+    padding:10px;
+    width:200px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.1);
+    transition:0.3s;
+    text-align:center;
+}
+.card:hover{
+    transform:scale(1.05);}
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:6px;}
+.card a{
+    display:block;
+    margin-top:10px;
+    text-decoration:none;
+    color:#ffe8e8;
+    font-weight:bold;
+    font-size: 25px;}
+.card p{
+    padding:10px 5px;
+    font-size:15px;
+    color:bisque;}
+footer{
+    text-align:center;
+    background:#222;
+    color:white;
+    padding:12px;
+    margin-top:30px;}
+@media (max-width:768px){
+    .recipes{
+        justify-content:center;}
+    .card{
+        width:45%;
+    }}
+@media (max-width:500px){
+    .navbar{
+        flex-direction:column;
+        align-items:flex-start;}
+    .navbar ul{
+        flex-direction:column;
+        gap:8px;
+        margin-top:10px;}
+    .card{
+        width:100%;}
+}
+
+#recipe1{
+    background-color: #cbc8c8;
+    color:#222;}
+.recipe-card{
+    display:flex;
+    gap:20px;
+    background:#ffffff;
+    padding:20px;
+    margin-top:30px;
+    border-radius:15px;
+    border:2px solid #ffccbc;
+    align-items:center;
+}
+
+.recipe-card .text{
+    flex:1;}
+.recipe-card .image{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.recipe-card img{
+    width:100%;
+    max-width:350px;
+    border-radius:12px;
+}
+.text{
+    padding:0 15px;
+    font-size: 15px;
+    text-align: left;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color:black;}
+.VEGPASTA{
+    font-size:24px;
+    font-weight:bold;
+    border:2px solid green;
+    padding:6px 12px;
+    border-radius:6px;
+    display:inline-block;
+    background:#b2e7b8;
+    color:darkgreen;}
+.NON-VEGPASTA{
+    font-size:24px;
+    font-weight:bold;
+    border:2px solid #b71c1c;
+    padding:6px 12px;
+    border-radius:6px;
+    display:inline-block;
+    background:#fdecea;
+    color:#b71c1c;}
+.desc{
+    text-align:center;
+    margin-top:15px;
+    font-size:16px;
+    background:#312109;
+    padding:15px;
+    color:#ffeded;
+    border-radius:10px;}
+.VEGPIZZA{
+    font-size:24px;
+    font-weight:bold;
+    padding:6px 12px;
+    border-radius:20px;
+    background:#4caf50;
+    color:white;}
+.NONVEGPIZZA{
+    font-size:24px;
+    font-weight:bold;
+    padding:6px 12px;
+    border-radius:20px;
+    background:#e53935;
+    color:white;}
+#lsa{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background:#44344f;
+    color:#e4b9b9;
+    }
+#set{
+    color: #ffeded;
+    font-size: 30px;
+    font-family: monospace;}
+.intro{
+    text-align:center;
+    font-size: 25px;
+    margin:15px 0;
+    padding:15px;
+    background:#273e48;
+    border-radius:10px;}
+.grid{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:20px;
+    margin-top:20px;
+    font-size:20px;
+    color:black;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;}
+.box{
+    background:white;
+    padding:10px;
+    border-radius:10px;}
+.box img{
+    width:100%;}
+.recipe{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:20px;
+    margin-top:25px;}
+.ingredients, .steps{
+    background:rgb(0, 0, 0);
+    padding:15px;
+    font-size: 20px;
+    color:bisque;
+    border-radius:10px;}
+.cake{
+    width:80%;
+    margin:30px auto;}
+.intcake{
+    padding:15px;
+    background:#3d1321;
+    color:#f8bbd0;
+    border-left:5px solid pink;
+    margin: 20px;}
+.main-recipe{
+    background:#43043d;
+    padding:20px;
+    color:#ffe8e8;
+    border:10px solid #42051a;
+    border-radius: 20px;}
+.type-box{
+    display:inline-block;
+    width:30%;
+    margin:10px 1%;
+    padding:15px;
+    background:#3a0215;
+    border:10px solid #2e0412;
+    color:#fff8f5;
+    border-radius: 20px;}
+.note{
+    margin-top:25px;
+    padding:15px;
+    background:#fff3e0;
+    border-left:5px solid orange;}
+.main-recipe img{
+    width:100%;}
+.type-box img{
+    width:100%;}
+.wrap{
+    width:80%;
+    margin:30px auto;}
+.about{
+    background:#062841;
+    padding:15px;
+    border-left:5px solid #2196f3;
+    color:#e4b9b9;
+margin: 20px;}
+.block{
+    color:#42a5f5;
+    background:#091c56;
+    padding:20px;
+    border:10px solid #90caf9;
+    border-radius:20px;}
+.block img{
+    width:100%;}
+.list{
+    margin-top:20px;}
+.item{
+    padding:10px;
+    margin:10px 0;
+    background:#f1f8ff;
+    border-left:4px solid #42a5f5;
+}
+ul,ol{
+    margin-left:20px;
+    margin-top:10px;}
+li{
+    margin-bottom:5px;
+}
+@media (max-width:768px){
+    .recipe-card{
+        flex-direction:column;}
+    .grid{
+        grid-template-columns:1fr;}
+    .recipe{
+        grid-template-columns:1fr;}
+    .type-box{
+        width:100%;}
+    .wrap{
+        width:95%;}}
+.container{
+    margin-bottom:40px;
+    gap: 30px;}
+.recipe-card{
+    margin-bottom:30px;}
+.VEGPIZZA,
+.NONVEGPIZZA{
+    font-size:20px;
+    font-weight:bold;
+    padding:4px 10px;
+    border-radius:15px;
+    display:inline-block;
+    width:auto;}
+.VEGPIZZA{
+    background:#4caf50;
+    color:white;}
+.NONVEGPIZZA{
+    background:#e53935;
+    color:white;}
+
+
